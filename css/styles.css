@@ -248,7 +248,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   background-color: var(--primario);
   background-image:
     linear-gradient(95deg, rgba(18, 39, 68, 0.92) 0%, rgba(26, 54, 93, 0.78) 52%, rgba(26, 54, 93, 0.45) 100%),
-    url('../images/proyecto.jpg');
+    url('../pages/images/hero.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -922,7 +922,7 @@ input, textarea, select {
     padding: 40px 0;
     background-image:
       linear-gradient(180deg, rgba(18, 39, 68, 0.90) 0%, rgba(26, 54, 93, 0.85) 100%),
-      url('../images/proyecto.jpg');
+      url('../pages/images/hero.png');
   }
 
   .testimonios-grid {
